@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MatheTrainer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <header>
+            <h1>MatheTrainer</h1>
+            <button id="home">Übersicht</button>
+        </header>
+
+        <!-- Hier zeigt JavaScript die aktuelle Ansicht an. -->
+        <div id="app"></div>
+
+        <footer>Ohne Anmeldung · Lernstand bleibt in diesem Browser.</footer>
+    </main>
+
+    <!-- Zuerst Fragen laden, dann die Anwendung starten. -->
+    <script src="fragen/index.js"></script>
+    <script src="fragen/grundlagen.js"></script>
+    <script src="fragen/quadratische-gleichungen.js"></script>
+    <script src="fragen/wurzelgleichungen.js"></script>
+    <script src="fragen/bruchgleichungen.js"></script>
+    <script src="fragen/ungleichungen.js"></script>
+    <script src="fragen/lineare-funktionen.js"></script>
+    <script src="fragen/pool.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
